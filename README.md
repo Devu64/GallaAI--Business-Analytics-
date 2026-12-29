@@ -98,7 +98,7 @@ Executive Overview with health score, key figures and business alerts.
 Today's Decisions with BUY, COLLECT and CLEAR recommendations.
 
 ## Project Demo
-[Demo video link not available yet]
+(screenshots/video1.mp4)
 
 ## Team Contributions
 - DEVIKA C.N: Project architecture and overall development, AI and machine learning integration, demand forecasting and business intelligence, core functionality and system integration.
