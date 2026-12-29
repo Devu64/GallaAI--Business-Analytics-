@@ -1,0 +1,10 @@
+
+.streamlit/secrets.toml
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.env
+*.db
+*.sqlite3
+"@ | Set-Content -Encoding UTF8 .gitignore
